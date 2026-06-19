@@ -1,0 +1,73 @@
+{
+  "users": [
+    {
+      "nom": "marieme",
+      "email": "marieme06",
+      "mdp": "0610",
+      "id": "5PxytrCUsD0"
+    },
+    {
+      "nom": "fatou",
+      "email": "fatou06",
+      "mdp": "0611",
+      "id": "XN5syCQ8kRw"
+    },
+    {
+      "nom": "omar",
+      "email": "omar",
+      "insMdp": "1234",
+      "id": "Nc0zzQbO4Ek"
+    },
+    {
+      "nom": "modou",
+      "email": "modou",
+      "insMdp": "1234",
+      "id": "YottLBq7wWQ"
+    },
+    {
+      "nom": "Bineta NDIAYE",
+      "email": "bineta",
+      "insMdp": "1234",
+      "id": "WExJh8tImZw"
+    },
+    {
+      "nom": "Fatima GUEYE",
+      "email": "fatima",
+      "insMdp": "1234",
+      "id": "SH4SJb-pWAU"
+    },
+    {
+      "nom": "Seugne bi",
+      "email": "seugne",
+      "insMdp": "1234",
+      "id": "lw_IqZ5ppeY"
+    }
+  ],
+  "addPaysan": [
+    {
+      "id": "1",
+      "nomComplet": "marieme NDONG",
+      "telephone": "775677878",
+      "localite": "Mbour",
+      "sexe": "Femme",
+      "surface": 250,
+      "culture": "Riz"
+    },
+    {
+      "id": "Ob37AOqWiCI",
+      "nomComplet": "",
+      "telephone": "",
+      "localite": "",
+      "sexe": "",
+      "surface": "",
+      "culture": ""
+    }
+  ],
+  "sessions": [
+    {
+      "id": "1",
+      "nom": "marieme"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
