@@ -121,7 +121,7 @@ Bord.apresPage = async ()=>{
 })
 console.log(conv);
 
-onglet(ongletPaysan,'/Paysan');
+onglet(ongletPaysan,'/interfaceAjouterPaysan');
 
 function onglet(nom, route){
     nom.addEventListener("click", ()=>{
