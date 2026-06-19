@@ -1,2 +1,2 @@
-import { initialize } from "./routeur.js";
+import { initialize } from "./route.js";
 initialize();

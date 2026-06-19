@@ -1,7 +1,7 @@
 
 
 const mesRoutes = {
-    '/' : 'relcome',
+    '/' : 'welcome',
     '/login' : 'login',
     '/register' : 'register',
     '/dashord' : 'dashord',
