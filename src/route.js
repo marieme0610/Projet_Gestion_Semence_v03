@@ -4,7 +4,7 @@ const mesRoutes = {
     '/' : 'welcome',
     '/login' : 'login',
     '/register' : 'register',
-    '/dashord' : 'dashord',
+    '/dashbord' : 'dashbord',
     '/interfaceAjouterPaysan' : 'interfaceAjouterPaysan',
     '/interfaceStocks' : 'interfaceStocks',
     '/interfaceDistributions' : 'interfaceDistributions',
