@@ -45,22 +45,13 @@
   ],
   "addPaysan": [
     {
-      "id": "1",
-      "nomComplet": "marieme NDONG",
-      "telephone": "775677878",
-      "localite": "Mbour",
+      "id": "EDMH_1ILSAw",
+      "nomComplet": "Coumba SAKHO",
+      "telephone": "77689009",
+      "localite": "Diourbel",
       "sexe": "Femme",
-      "surface": 250,
-      "culture": "Riz"
-    },
-    {
-      "id": "Ob37AOqWiCI",
-      "nomComplet": "",
-      "telephone": "",
-      "localite": "",
-      "sexe": "",
-      "surface": "",
-      "culture": ""
+      "surface": "3000",
+      "culture": "Sorgho"
     }
   ],
   "sessions": [

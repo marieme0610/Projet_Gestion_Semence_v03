@@ -85,15 +85,8 @@ login.apresPage = ()=>{
             body : JSON.stringify(nouvSession)
             
         })
-            console.log("ans  Session");
-
-
-      
-        console.log("avant");
         
          navigation('/dashbord');
-        console.log("apres");
-
        
         }
 }) 

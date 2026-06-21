@@ -1,5 +1,6 @@
 import interfaceAjouterPaysan from "../interfaceAjouterPaysan.js";
 import { tabPaysans } from "./tabPaysan.js";
+import { ajoutPyasanBD, recupPyasanBD } from "../../../../server.js";
 const ajoutPaysans = ()=>{
     const tbody = document.querySelector("tbody");
     const central = document.querySelector(".central");
@@ -60,56 +61,33 @@ central.append(div);
   const buttonAjout = document.querySelector(".ajouPys");
   buttonAjout.addEventListener("click",async (e)=>{
     e.preventDefault();
-    tabPaysans();
-    console.log(tabOngletPaysan);
     
-
-    // for (let i = 0; i < tabOngletPaysan.length; i++) {
-    // tabOngletPaysan[i].id = i + 1;}
+    
     let namePvalue = nameP.value;
     let telPvalue = telP.value;
     let locPvalue = locP.value;
     let sexPvalue = sexP.value;
     let surPvalue = surP.value;
     let cultPvalue = cultP.value;
-    
-    let tr = document.createElement("tr");
-    tr.innerHTML = `<td>${tabOngletPaysan.id}</td>
-                    <td>${namePvalue}</td>
-                    <td>${telPvalue}</td>
-                    <td>${locPvalue}</td>
-                    <td>${sexPvalue}</td>
-                    <td>${surPvalue}</td>
-                    <td>${cultPvalue}</td>
-                    <td><button>Supprimer</button></td>`
 
-   tbody.prepend(tr);                 
 
-   let   newPaysan = {
-      id: `${tabOngletPaysan.id}`,
-      nomComplet: `${namePvalue}`,
-      telephone:`${telPvalue}` ,
-      localite: `${locPvalue}`,
-      sexe: `${sexPvalue}`,
-      surface: `${surPvalue}`,
-      culture: `${cultPvalue}`
+   let  newPaysan = {
+        id: 1,
+        nomComplet: `${namePvalue}`,
+        telephone:`${telPvalue}` ,
+        localite: `${locPvalue}`,
+        sexe: `${sexPvalue}`,
+        surface: `${surPvalue}`,
+        culture: `${cultPvalue}`
    }
-
-    console.log(newPaysan);
-   
-//    tabPaysans.unshift(newPaysan);
 
    flou.classList.add("cache");
     div.remove();
-
-    await fetch('http://localhost:3000/addPaysan',{
-        method : 'POST',
-        headers : {'Content-type' :  'application/json'},
-        body : JSON.stringify(newPaysan)
-    });
+    ajoutPyasanBD(newPaysan);
 
  
   })
+
 
     
 })

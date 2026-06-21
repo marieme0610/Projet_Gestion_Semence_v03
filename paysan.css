@@ -110,3 +110,20 @@ background-color:#1F5F50 ;
         {
             display: none !important;
         }
+
+        .btnSup{
+            background-color: #2AA170;
+            box-shadow: 0 0 px rgb(156, 155, 155);
+            padding: 0.5rem;
+            border: rgb(112, 22, 22) 1px solid;
+            border-radius: 8px;
+            width: 100%;
+            color: #d6d8d8;
+            font-size: 15px;
+        }
+
+        .btnSup:hover{
+            background-color: #dc0b15;
+            box-shadow: 0 0 px rgb(156, 155, 155);
+            padding: 0.5rem;
+        }
